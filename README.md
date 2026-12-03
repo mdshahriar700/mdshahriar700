@@ -1,38 +1,200 @@
-<h1 align="center">Hi 👋, I'm Md Shahriar</h1>
-<h3 align="center">A passionate frontend developer from Bangladesh</h3>
+<!-- ==================== HEADER ==================== -->
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=mdshahriar700&label=Profile%20views&color=0e75b6&style=flat" alt="mdshahriar700" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mdshahriar700" alt="mdshahriar700" /></a> </p>
-
-- 🔭 I’m currently working on [Sutraa House](https://github.com/osshasriar-creator/Sutraa-House)
-
-- 🌱 I’m currently learning **Automation with AI**
-
-- 👯 I’m looking to collaborate on [Veloura](https://github.com/mdshahriar700/Veloura)
-
-- 🤝 I’m looking for help with [Sk World](https://github.com/mdshahriar700/sk-world)
-
-- 👨‍💻 All of my projects are available at [https://shahriar-dev.pages.dev/](https://shahriar-dev.pages.dev/)
-
-- 💬 Ask me about **Full Stack Dev**
-
-- 📫 How to reach me **mdshahriar470@gmail.com**
-
-- 📄 Know about my experiences [https://shahriar-dev.pages.dev/](https://shahriar-dev.pages.dev/)
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/hm shahriar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hm shahriar" height="30" width="40" /></a>
-<a href="https://fb.com/hm shahriar" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="hm shahriar" height="30" width="40" /></a>
-<a href="https://instagram.com/im_shahriar_07" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="im_shahriar_07" height="30" width="40" /></a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:164e63,100:7c3aed&height=220&section=header&text=MD%20SHAHRIAR&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DESIGN%20%E2%80%A2%20DEVELOPMENT%20%E2%80%A2%20AUTOMATION&descAlignY=60&descSize=16" width="100%" alt="Md Shahriar — Design, Development and Automation" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://appwrite.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/appwriteio/appwriteio-icon.svg" alt="appwrite" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://codeigniter.com" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/codeigniter.svg" alt="codeigniter" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.electronjs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" alt="electron" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.gatsbyjs.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gatsbyjs/gatsbyjs-icon.svg" alt="gatsby" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://jasmine.github.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jasmine/jasmine-icon.svg" alt="jasmine" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://www.elastic.co/kibana" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/elasticco_kibana/elasticco_kibana-icon.svg" alt="kibana" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nestjs.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-plain.svg" alt="nestjs" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://svelte.dev" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Svelte_Logo.svg" alt="svelte" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> </a> </p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=AI-Powered+Web+Developer;Building+Modern+Web+Experiences;Turning+Ideas+Into+Working+Products;Exploring+AI+Automation" width="100%" alt="AI-Powered Web Developer" />
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mdshahriar700&show_icons=true&locale=en&layout=compact" alt="mdshahriar700" /></p>
+<h3 align="center">
+  Beautiful interfaces. Practical applications. Thoughtful development.
+</h3>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mdshahriar700&show_icons=true&locale=en" alt="mdshahriar700" /></p>
+<p align="center">
+  Based in Bangladesh 🇧🇩 · Building for the web 🌐
+</p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mdshahriar700&" alt="mdshahriar700" /></p>
+<p align="center">
+  <a href="https://shahriar-dev.pages.dev/">
+    <img src="https://img.shields.io/badge/PORTFOLIO-020617?style=for-the-badge&logo=googlechrome&logoColor=22d3ee" alt="Portfolio" />
+  </a>
+  <a href="mailto:mdshahriar470@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-020617?style=for-the-badge&logo=gmail&logoColor=f472b6" alt="Email" />
+  </a>
+  <a href="https://www.instagram.com/im_shahriar_07/">
+    <img src="https://img.shields.io/badge/INSTAGRAM-020617?style=for-the-badge&logo=instagram&logoColor=a78bfa" alt="Instagram" />
+  </a>
+  <a href="https://github.com/mdshahriar700?tab=repositories">
+    <img src="https://img.shields.io/badge/PROJECTS-020617?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub Projects" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=mdshahriar700&label=PROFILE%20VIEWS&color=0891b2&style=flat-square" alt="Profile view counter" />
+  <img src="https://img.shields.io/github/followers/mdshahriar700?label=Followers&style=flat-square&color=8b5cf6&labelColor=0f172a" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/mdshahriar700?label=Stars%20Received&style=flat-square&color=fbbf24&labelColor=0f172a" alt="GitHub stars received" />
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmdshahriar700&query=%24.public_repos&label=Public%20Repos&style=flat-square&color=22d3ee&labelColor=0f172a" alt="Total public repositories" />
+</p>
+
+---
+
+## ◈ About Me
+
+I'm **Md Shahriar**, an **AI-powered web developer** who turns ideas into responsive websites and practical web applications.
+
+I combine interface design, frontend development, backend integrations, and AI-assisted workflows to build experiences that look polished and work smoothly.
+
+- 🔭 **Currently building:** Sutraa House and projects for my development portfolio.
+- 🌱 **Currently exploring:** AI automation and connected workflows.
+- 💻 **What I create:** Business websites, landing pages, e-commerce experiences, dashboards, and custom web applications.
+- 🤝 **Open to:** Freelance projects, collaborations, and useful product ideas.
+- 💬 **Ask me about:** React, frontend development, full-stack applications, and AI-assisted development.
+- 📬 **Contact:** [mdshahriar470@gmail.com](mailto:mdshahriar470@gmail.com)
+- 🌐 **Portfolio:** [shahriar-dev.pages.dev](https://shahriar-dev.pages.dev/)
+
+> Understand the problem. Design with purpose. Build, test, and improve.
+
+---
+
+## ◈ Development Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,git,github,cloudflare&theme=dark&perline=8" alt="React, JavaScript, HTML, CSS, Tailwind CSS, Git, GitHub and Cloudflare" />
+</p>
+
+| Area | Technologies & Tools |
+| :--- | :--- |
+| **Frontend** | React · JavaScript · HTML · CSS · Tailwind CSS |
+| **Backend & Deployment** | Cloudflare Pages · Pages Functions |
+| **Data & Media** | Cloudflare R2 · Turso · Cloudinary |
+| **Development Workflow** | Git · GitHub · AI Studio · AI Coding Assistants |
+| **Learning & Exploration** | AI Automation · Connected Workflows |
+
+---
+
+## ◈ Featured Projects
+
+### 🛍️ Sutraa House
+A fashion storefront focused on visual presentation and responsive browsing.
+
+**Fashion · Storefront · Responsive Design**
+
+[Explore Website ↗](https://sutraa-house.pages.dev/)
+
+---
+
+### 🐠 AquaLife
+An aquarium and fish website combining immersive visuals with product discovery.
+
+**Aquarium · Product Showcase · Web Experience**
+
+[Explore Website ↗](https://aqualife-502.pages.dev/)
+
+---
+
+### ✨ Veloura
+A portfolio website designed to present work clearly across desktop and mobile.
+
+**Portfolio · Personal Branding · Responsive UI**
+
+[Explore Website ↗](https://veloura-4v9.pages.dev/)
+
+---
+
+### ⚡ Nexora
+A digital-product storefront designed around clear product presentation.
+
+**Digital Products · Storefront · Modern Interface**
+
+[Explore Website ↗](https://nexora-30y.pages.dev/)
+
+<p align="center">
+  <a href="https://shahriar-dev.pages.dev/">
+    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO_%E2%86%97-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore my portfolio" />
+  </a>
+</p>
+
+---
+
+## ◈ GitHub Analytics
+
+<p align="center">
+  <a href="https://github.com/mdshahriar700">
+    <img src="https://github-readme-stats.vercel.app/api?username=mdshahriar700&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=a78bfa&text_color=cbd5e1&ring_color=22d3ee&rank_icon=github" width="100%" alt="Md Shahriar's GitHub statistics" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mdshahriar700?tab=repositories">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdshahriar700&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=cbd5e1" width="70%" alt="Most used languages across public repositories" />
+  </a>
+</p>
+
+<sub>Language statistics reflect repository code composition, rather than proficiency.</sub>
+
+---
+
+## ◈ Contribution Streak
+
+<p align="center">
+  <a href="https://github.com/mdshahriar700">
+    <img src="https://streak-stats.demolab.com?user=mdshahriar700&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=F472B6&currStreakLabel=22D3EE&sideLabels=A78BFA&dates=94A3B8" width="100%" alt="Total contributions, current contribution streak and longest streak" />
+  </a>
+</p>
+
+---
+
+## ◈ Contribution Activity Graph
+
+<p align="center">
+  <a href="https://github.com/mdshahriar700">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=mdshahriar700&bg_color=0d1117&color=94a3b8&line=22d3ee&point=a78bfa&area=true&area_color=164e63&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity over the latest 31 days" />
+  </a>
+</p>
+
+---
+
+## ◈ Contribution Overview
+
+<p align="center">
+  <a href="https://github.com/mdshahriar700">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mdshahriar700&theme=tokyonight" width="100%" alt="GitHub contribution timeline and profile summary" />
+  </a>
+</p>
+
+---
+
+## ◈ Commit Activity
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mdshahriar700&theme=tokyonight" width="48%" alt="GitHub activity statistics" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mdshahriar700&theme=tokyonight&utcOffset=6" width="48%" alt="Commit distribution by hour in Bangladesh time, UTC plus 6" />
+</p>
+
+<sub>Commit activity follows GitHub's attribution and visibility rules. The hourly chart uses Bangladesh time.</sub>
+
+---
+
+## ◈ Let's Build Something
+
+<p align="center">
+  Have a website idea, a product to launch, or an interface to improve?<br />
+  <strong>Let's turn it into a working experience.</strong>
+</p>
+
+<p align="center">
+  <a href="mailto:mdshahriar470@gmail.com">
+    <img src="https://img.shields.io/badge/LET'S_TALK-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Md Shahriar" />
+  </a>
+  <a href="https://shahriar-dev.pages.dev/">
+    <img src="https://img.shields.io/badge/VIEW_MY_WORK-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View Md Shahriar's work" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>Md Shahriar · Design / Development / Automation</sub>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:164e63,100:7c3aed&height=100&section=footer" width="100%" alt="" />
