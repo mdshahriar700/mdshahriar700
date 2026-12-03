@@ -1,244 +1,113 @@
-<!-- ==================== ANIMATED HEADER ==================== -->
+<div align="center">
+
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · mdshahriar700</sub></p>
+<h1>Shahriar</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Bangladesh</sub></p>
+<p><a href="https://github.com/mdshahriar700">GitHub</a> &nbsp;·&nbsp; <a href="https://shahriar-dev.pages.dev/">Website</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/229183629?u=134511faf3fd70d194f8f378ab27fedc9f6627f1&amp;v=4" width="180" alt="Shahriar GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
+
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · TypeScript · CSS · HTML</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>4 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>37 contributions · 4 active days</p></td>
+</tr>
+</table>
+
+<p><sub>Building useful software and sharing the work in public.</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>37</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:164e63,100:7c3aed&height=230&section=header&text=MD%20SHAHRIAR&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=DESIGN%20%2F%20DEVELOPMENT%20%2F%20AUTOMATION&descAlignY=61&descSize=16" width="100%" alt="Md Shahriar — Design, Development and Automation" />
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=mdshahriar700"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=mdshahriar700&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229183629%3Fu%3D134511faf3fd70d194f8f378ab27fedc9f6627f1%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=mdshahriar700&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229183629%3Fu%3D134511faf3fd70d194f8f378ab27fedc9f6627f1%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Shahriar GitHub proof metrics" />
+</picture></a>
 </p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=mdshahriar700&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229183629%3Fu%3D134511faf3fd70d194f8f378ab27fedc9f6627f1%26v%3D4&repos=mdshahriar700%2Fmdshahriar700%2Cmdshahriar700%2Fsk-world%2Cmdshahriar700%2Fsumiya-shad%2Cmdshahriar700%2Fshahriar_damo&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=mdshahriar700&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229183629%3Fu%3D134511faf3fd70d194f8f378ab27fedc9f6627f1%26v%3D4&repos=mdshahriar700%2Fmdshahriar700%2Cmdshahriar700%2Fsk-world%2Cmdshahriar700%2Fsumiya-shad%2Cmdshahriar700%2Fshahriar_damo&v=recruiter-projects-1&mode=dark" width="100%" alt="Shahriar selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/mdshahriar700/mdshahriar700">mdshahriar700</a></h3>
+<p>A selected public project.</p>
+<p><sub>⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/mdshahriar700/mdshahriar700">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/mdshahriar700/sk-world">sk-world</a></h3><p>sk world</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/mdshahriar700/sumiya-shad">sumiya-shad</a></h3><p>This is my first Repository</p><p><sub>Open source · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/mdshahriar700/shahriar_damo">shahriar_damo</a></h3><p>This is my first Repository</p><p><sub>Open source · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1200&color=22D3EE&center=true&vCenter=true&width=750&height=60&lines=AI-Powered+Web+Developer;Building+Modern+Web+Experiences;Turning+Ideas+Into+Working+Products;Design.+Develop.+Automate." width="100%" alt="AI-Powered Web Developer — Building Modern Web Experiences" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=mdshahriar700&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229183629%3Fu%3D134511faf3fd70d194f8f378ab27fedc9f6627f1%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=mdshahriar700&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229183629%3Fu%3D134511faf3fd70d194f8f378ab27fedc9f6627f1%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Shahriar technology stack" />
+</picture>
 </p>
 
-<h3 align="center">
-  Beautiful interfaces. Practical applications. Thoughtful development.
-</h3>
+<table width="100%">
+<tr>
+<td width="33%" align="center"><strong>TypeScript</strong><br /><sub>100% of public code</sub></td>
+<td width="33%" align="center"><strong>CSS</strong><br /><sub>0% of public code</sub></td>
+<td width="33%" align="center"><strong>HTML</strong><br /><sub>0% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
 
 <p align="center">
-  Based in Bangladesh 🇧🇩 · Building for the web 🌐
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=mdshahriar700&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229183629%3Fu%3D134511faf3fd70d194f8f378ab27fedc9f6627f1%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=mdshahriar700&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F229183629%3Fu%3D134511faf3fd70d194f8f378ab27fedc9f6627f1%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Shahriar contribution activity" />
+</picture>
 </p>
 
-<p align="center">
-  <a href="https://shahriar-dev.pages.dev/">
-    <img src="https://img.shields.io/badge/PORTFOLIO-020617?style=for-the-badge&logo=googlechrome&logoColor=22d3ee" alt="Portfolio" />
-  </a>
-  <a href="mailto:mdshahriar470@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-020617?style=for-the-badge&logo=gmail&logoColor=f472b6" alt="Email" />
-  </a>
-  <a href="https://www.instagram.com/im_shahriar_07/">
-    <img src="https://img.shields.io/badge/INSTAGRAM-020617?style=for-the-badge&logo=instagram&logoColor=a78bfa" alt="Instagram" />
-  </a>
-  <a href="https://github.com/mdshahriar700?tab=repositories">
-    <img src="https://img.shields.io/badge/PROJECTS-020617?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub Projects" />
-  </a>
-</p>
+<hr />
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mdshahriar700&label=PROFILE%20VIEWS&color=0891b2&style=flat-square" alt="Profile view counter" />
-  <img src="https://img.shields.io/github/followers/mdshahriar700?label=Followers&style=flat-square&color=8b5cf6&labelColor=0f172a" alt="GitHub followers" />
-  <img src="https://img.shields.io/github/stars/mdshahriar700?label=Stars&style=flat-square&color=fbbf24&labelColor=0f172a" alt="GitHub stars" />
-</p>
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/mdshahriar700">GitHub</a><br /><a href="https://shahriar-dev.pages.dev/">Website</a></td>
+</tr>
+</table>
 
----
-
-## ◈ About Me
-
-I'm **Md Shahriar**, an **AI-powered web developer** who turns ideas into responsive websites and practical web applications.
-
-I combine interface design, frontend development, backend integrations and AI-assisted workflows to build experiences that look polished and work smoothly.
-
-- 🔭 **Currently building:** Sutraa House and projects for my development portfolio.
-- 🌱 **Currently exploring:** AI automation and connected workflows.
-- 💻 **What I create:** Business websites, landing pages, e-commerce experiences, dashboards and custom web applications.
-- 🤝 **Open to:** Freelance projects, collaborations and useful product ideas.
-- 💬 **Ask me about:** React, frontend development, full-stack applications and AI-assisted development.
-- 📬 **Contact:** [mdshahriar470@gmail.com](mailto:mdshahriar470@gmail.com)
-- 🌐 **Portfolio:** [shahriar-dev.pages.dev](https://shahriar-dev.pages.dev/)
-
-> Understand the problem. Design with purpose. Build, test and improve.
-
----
-
-## ◈ Developer Workspace
-
-~~~javascript
-const shahriar = {
-  name: "Md Shahriar",
-  role: "AI-Powered Web Developer",
-  location: "Bangladesh 🇧🇩",
-
-  focus: [
-    "Responsive Web Experiences",
-    "E-commerce & Business Websites",
-    "Custom Web Applications",
-    "Backend Integrations"
-  ],
-
-  workflow: [
-    "AI Studio",
-    "GitHub",
-    "Cloudflare Pages",
-    "Cloudflare Pages Functions"
-  ],
-
-  exploring: "AI Automation",
-  portfolio: "https://shahriar-dev.pages.dev/",
-  contact: "mdshahriar470@gmail.com"
-};
-~~~
-
-## ◈ Development Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,git,github,cloudflare&theme=dark&perline=8" width="100%" alt="React, JavaScript, HTML, CSS, Tailwind CSS, Git, GitHub and Cloudflare" />
-</p>
-
-| Area | Technologies & Tools |
-| :--- | :--- |
-| **Frontend** | React · JavaScript · HTML · CSS · Tailwind CSS |
-| **Backend & Deployment** | Cloudflare Pages · Pages Functions |
-| **Media & Storage** | Cloudflare R2 |
-| **Development Workflow** | Git · GitHub · AI Studio · AI Coding Assistants |
-| **Exploring** | AI Automation · Turso · Cloudinary · Connected Workflows |
-
----
-
-## ◈ Featured Projects
-
-### 🛍️ Sutraa House
-
-A fashion storefront focused on visual presentation and responsive browsing.
-
-**Fashion · Storefront · Responsive Design**
-
-[Explore Website ↗](https://sutraa-house.pages.dev/) · [View Source](https://github.com/osshasriar-creator/Sutraa-House)
-
-### 🐠 AquaLife
-
-An aquarium and fish website combining immersive visuals with product discovery.
-
-**Aquarium · Product Showcase · Web Experience**
-
-[Explore Website ↗](https://aqualife-502.pages.dev/)
-
-### ✨ Veloura
-
-A portfolio website designed to present work clearly across desktop and mobile.
-
-**Portfolio · Personal Branding · Responsive UI**
-
-[Explore Website ↗](https://veloura-4v9.pages.dev/) · [View Source](https://github.com/mdshahriar700/Veloura)
-
-### ⚡ Nexora
-
-A digital-product storefront designed around clear product presentation.
-
-**Digital Products · Storefront · Modern Interface**
-
-[Explore Website ↗](https://nexora-30y.pages.dev/)
-
-<p align="center">
-  <a href="https://shahriar-dev.pages.dev/">
-    <img src="https://img.shields.io/badge/EXPLORE_MY_PORTFOLIO-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Explore my portfolio" />
-  </a>
-</p>
-
----
-
-<!-- ==================== ANIMATED ANALYTICS ==================== -->
-
-## ◈ GitHub Analytics
-
-<p align="center">
-  <a href="https://github.com/mdshahriar700">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mdshahriar700&theme=tokyonight&animation=load&duration=3" width="49%" alt="GitHub statistics" />
-  </a>
-  <a href="https://github.com/mdshahriar700?tab=repositories">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mdshahriar700&theme=tokyonight&animation=draw&duration=3" width="49%" alt="Language distribution across repositories" />
-  </a>
-</p>
-
-<p align="center">
-  <sub>Language distribution describes repository activity, not proficiency.</sub>
-</p>
-
-<p align="center">
-  <a href="https://github.com/mdshahriar700?tab=repositories">Explore repositories ↗</a>
-</p>
-
----
-
-## ◈ Contribution Overview
-
-<p align="center">
-  <a href="https://github.com/mdshahriar700">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mdshahriar700&theme=tokyonight&animation=rgb-soft&duration=10" width="100%" alt="GitHub contribution overview with animated color accents" />
-  </a>
-</p>
-
-## ◈ Contribution Streak
-
-<p align="center">
-  <a href="https://github.com/mdshahriar700">
-    <img src="https://streak-stats.demolab.com?user=mdshahriar700&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=F472B6&currStreakLabel=22D3EE&sideLabels=A78BFA&dates=94A3B8" width="100%" alt="Current and longest GitHub contribution streak" />
-  </a>
-</p>
-
----
-
-## ◈ Contribution Activity
-
-<p align="center">
-  <a href="https://github.com/mdshahriar700?tab=overview">
-    <img
-      src="https://ghchart.rshah.org/22d3ee/mdshahriar700"
-      width="100%"
-      alt="Md Shahriar's GitHub contribution calendar"
-    />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/mdshahriar700?tab=overview">
-    View contribution activity ↗
-  </a>
-</p>
-
----
-
-## ◈ Coding Patterns
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mdshahriar700&theme=tokyonight&animation=stagger&duration=3" width="49%" alt="Languages ranked by commit activity" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mdshahriar700&theme=tokyonight&utcOffset=6&animation=draw&duration=3" width="49%" alt="Commit distribution by hour in Bangladesh time" />
-</p>
-
-<p align="center">
-  <sub>Hourly activity uses Bangladesh time — UTC+6.</sub>
-</p>
-
----
-
-## ◈ Let's Build Something
-
-<p align="center">
-  Have a website idea, a product to launch, or an interface to improve?<br />
-  <strong>Let's turn it into a working experience.</strong>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=1500&color=A78BFA&center=true&vCenter=true&width=700&height=55&lines=Your+Next+Website+Starts+With+An+Idea.;Let%27s+Build+It+Together." width="100%" alt="Your next website starts with an idea. Let's build it together." />
-</p>
-
-<p align="center">
-  <a href="mailto:mdshahriar470@gmail.com">
-    <img src="https://img.shields.io/badge/LET%27S_TALK-7c3aed?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Md Shahriar" />
-  </a>
-  <a href="https://shahriar-dev.pages.dev/">
-    <img src="https://img.shields.io/badge/VIEW_MY_WORK-0891b2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="View Md Shahriar's work" />
-  </a>
-</p>
-
-<p align="center">
-  <sub>MD SHAHRIAR · DESIGN / DEVELOPMENT / AUTOMATION</sub>
-</p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:164e63,100:7c3aed&height=110&section=footer" width="100%" alt="" />
+<p align="center"><sub>Shahriar · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=mdshahriar700">GitSkins</a></sub></p>
