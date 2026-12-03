@@ -187,10 +187,22 @@ A digital-product storefront designed around clear product presentation.
 ## ◈ Contribution Activity
 
 <p align="center">
-  <a href="https://github.com/mdshahriar700">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=mdshahriar700&bg_color=0d1117&color=94a3b8&line=22d3ee&point=a78bfa&area=true&area_color=164e63&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="Recent GitHub contribution activity" />
+  <a href="https://github.com/mdshahriar700?tab=overview">
+    <img
+      src="https://ghchart.rshah.org/22d3ee/mdshahriar700"
+      width="100%"
+      alt="Md Shahriar's GitHub contribution calendar"
+    />
   </a>
 </p>
+
+<p align="center">
+  <a href="https://github.com/mdshahriar700?tab=overview">
+    View contribution activity ↗
+  </a>
+</p>
+
+---
 
 ## ◈ Coding Patterns
 
